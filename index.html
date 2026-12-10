@@ -1,199 +1,213 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <title>NO LIMITE – La soirée Azito, 22 décembre 2026</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0816">
-  <meta name="description" content="NO LIMITE, la soirée Azito. Mardi 22 décembre 2026, Eden Beach, dès 20h jusqu’à l’aube. Ticket 3 000 FCFA.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="NO LIMITE – La soirée Azito">
-  <meta property="og:description" content="La nuit où la lagune s’enflamme. Mardi 22 décembre 2026 à Eden Beach, Azito. Ticket 3 000 FCFA.">
-
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NO LIMITE ÉVENT — La nuit où la lagune s'enflamme | REAL'EKIP</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap top">
-    <span class="brand">RÉAL’EKIP</span>
-    <a class="pill" href="#reserver">Réserver</a>
-  </div>
+  <!-- BARRE DE NAVIGATION -->
+  <header>
+    <div class="logo">
+      NO LIMITE
+      <span>BY REAL'EKIP</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#programme">Programme</a>
+      <a href="#affiche">L'Affiche & Galerie</a>
+      <a href="#billetterie">Ticket</a>
+      <a href="#infos">Infos & Contact</a>
+    </nav>
+    <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="nav-btn">Réserver (3K)</a>
+  </header>
 
-  <div class="wrap title">
-    <h1 class="display">
-      <span class="l1">NO</span>
-      <span class="l2">LIMITE</span>
-    </h1>
-    <p class="tag">La soirée Azito, en bordure d’eau.</p>
-    <p class="when"><b>Mardi 22 décembre 2026</b>, Eden Beach, Azito. Dès 20h jusqu’à l’aube.</p>
-    <p class="promo">La nuit où la lagune s’enflamme. Une expérience inoubliable, riche en émotions et en découvertes.</p>
-
-    <p class="cta">
-      <a class="btn" href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener noreferrer">Acheter mon ticket sur Tikerama</a>
+  <!-- BANNIÈRE D'ACCUEIL (HERO) AVEC FOND SOIRÉE PLEIN AIR -->
+  <section class="hero">
+    <div class="badge-organizer">🌴 REAL'EKIP PRÉSENTE 🌴</div>
+    <h1>NO LIMITE</h1>
+    <p class="slogan">« La nuit où la lagune s'enflamme »</p>
+    <p class="hero-subtitle">
+      Préparez-vous à vivre une soirée exceptionnelle au bord de l'eau à <strong>Eden Beach d'Azito</strong> : DJ Live, prestations artistiques, grillades, jeux et ambiance garantie jusqu'à l'aube !
     </p>
 
-    <div class="count" id="count" role="timer" aria-live="off" aria-label="Compte à rebours avant la soirée">
-      <div><strong id="d">--</strong><span>jours</span></div>
-      <div><strong id="h">--</strong><span>heures</span></div>
-      <div><strong id="m">--</strong><span>minutes</span></div>
-      <div><strong id="s">--</strong><span>secondes</span></div>
+    <!-- COMPTE À REBOURS EN DIRECT -->
+    <div class="countdown" id="countdown">
+      <div class="time-box"><span id="days">00</span><small>Jours</small></div>
+      <div class="time-box"><span id="hours">00</span><small>Heures</small></div>
+      <div class="time-box"><span id="minutes">00</span><small>Min</small></div>
+      <div class="time-box"><span id="seconds">00</span><small>Sec</small></div>
     </div>
 
-    <p class="state" id="live">C’est ce soir. Les portes sont ouvertes.</p>
-    <p class="state" id="over">La soirée est terminée. Merci à tous, à bientôt.</p>
+    <!-- INFORMATIONS CLÉS -->
+    <div class="key-pills">
+      <div class="pill">📅 <strong>22 Décembre 2026</strong> • 20h jusqu'à l'aube</div>
+      <div class="pill">📍 <strong>Eden Beach</strong>, Azito Yopougon</div>
+      <div class="pill">🍸 <strong>Cocktail ou Shot offert</strong></div>
+      <div class="pill">✨ Dress Code : <strong>Sexy & Élégant</strong></div>
+    </div>
 
-    <noscript>
-      <p class="when">Activez JavaScript pour voir le compte à rebours. Rendez-vous le 22 décembre 2026 à 20h.</p>
-    </noscript>
-  </div>
+    <!-- BOUTONS D'ACTION -->
+    <div class="cta-group">
+      <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="btn-primary">
+        🎟️ Réserver sur Tikerama (3 000 F)
+      </a>
+      <a href="https://wa.me" target="_blank" rel="noopener" class="btn-whatsapp">
+        💬 WhatsApp Réservation
+      </a>
+    </div>
+  </section>
 
-  <div class="water" aria-hidden="true"><i></i><i></i><i></i></div>
-</header>
+  <!-- SECTION PROGRAMME -->
+  <section id="programme">
+    <h2 class="section-title">Au Programme</h2>
+    <p class="section-desc">Le plaisir sans limite, l'ambiance sans frontière les pieds dans le sable.</p>
 
-<main>
+    <div class="grid-cards">
+      <div class="card">
+        <div class="card-icon">🎲</div>
+        <h3>Espace Jeux & Défis</h3>
+        <p>Affronte tes amis autour de parties de <strong>Ludo, Baby-foot, Dame et Billard</strong> toute la nuit.</p>
+      </div>
 
-  <section>
-    <div class="wrap">
-      <h2 class="display">Infos pratiques</h2>
-      <div class="info">
-        <div><h3>Lieu</h3><strong>Eden Beach</strong><p>Espace Eden Beach, Azito</p></div>
-        <div><h3>Horaire</h3><strong>Dès 20h</strong><p>Jusqu’à l’aube</p></div>
-        <div><h3>Dress code</h3><strong>Sexy &amp; élégant</strong><p>Venez en tenue de fête.</p></div>
+      <div class="card">
+        <div class="card-icon">🎧</div>
+        <h3>DJ Live & Prestations</h3>
+        <p>Prestations artistiques, danse non-stop et DJ Live pour faire vibrer la lagune jusqu'à l'aube.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🍹</div>
+        <h3>Cocktail ou Shot Offert</h3>
+        <p>Un <strong>cocktail ou un shot offert</strong> dès ton arrivée, accompagné de savoureuses <strong>grillades</strong> sur place.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌊</div>
+        <h3>Plage & Plein Air</h3>
+        <p>Un cadre magnifique au bord de l'eau à <strong>Azito Eden Beach</strong> sous les étoiles.</p>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <h2 class="display">Au programme</h2>
-      <ul class="games">
-        <li>Ludo</li>
-        <li>Baby-foot</li>
-        <li>Dame</li>
-        <li>Billard</li>
-        <li class="art">Prestation artistique</li>
+  <!-- SECTION AFFICHE OFFICIELLE & GALERIE -->
+  <section id="affiche">
+    <h2 class="section-title">L'Affiche & L'Ambiance</h2>
+    <p class="section-desc">Découvre l'affiche officielle de NO LIMITE ÉVENT et l'esprit de la soirée.</p>
+
+    <div class="gallery">
+      <!-- AFFICHE OFFICIELLE RÉCUPÉRÉE DE TIKERAMA -->
+      <div class="gallery-item poster-card">
+        <img src="images/Affiche Officiel NO LIMIT.jpg" alt="Affiche officielle NO LIMITE ÉVENT">
+        <div class="gallery-caption">🔥 Affiche Officielle — NO LIMITE ÉVENT</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/DJ.jpg" alt="Soirée DJ Live en plein air">
+        <div class="gallery-caption">🎧 DJ Live & Prestations Artistiques</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/Boissons rafraîchissante.jpg" alt="Cocktail ou shot offert">
+        <div class="gallery-caption">🍸 Cocktail ou Shot Offert & Grillades</div>
+      </div>
+
+            <div class="gallery-item">
+        <img src="images/billard.jpg" alt="Espace Billard NO LIMITE">
+        <div class="gallery-caption">🎱 Espace Billard & Jeux</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION BILLETTERIE TIKERAMA -->
+  <section id="billetterie">
+    <h2 class="section-title">Prends ton Ticket</h2>
+    <p class="section-desc">Clique sur réserver pour commander directement ton pass officiel sur Tikerama.</p>
+
+    <div class="ticket-box">
+      <span class="ticket-tag">BILLETTERIE OFFICIELLE TIKERAMA</span>
+      <h3>PASS NO LIMITE — 22 DÉC. 2026</h3>
+      <div class="price">3 000 <span>FCFA</span></div>
+
+      <ul class="perks-list">
+        <li>✅ Accès complet à la soirée plage (20h à l'aube)</li>
+        <li>✅ <strong>1 Cocktail ou 1 Shot offert</strong></li>
+        <li>✅ Accès libre aux jeux (Ludo, Baby-foot, Dame, Billard)</li>
+        <li>✅ Prestations artistiques & DJ Live</li>
       </ul>
-      <p class="lead">DJ live, cocktails et boissons, grillades et danse non-stop, les pieds au bord de l’eau. Jouez entre amis, dansez, restez jusqu’au lever du jour.</p>
+
+      <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="btn-primary full-width">
+        🎟️ Réserver maintenant sur Tikerama
+      </a>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <h2 class="display">L’ambiance</h2>
-      <div class="cards">
+  <!-- SECTION INFOS PRATIQUES, MAPS & FORMULAIRE -->
+  <section id="infos">
+    <h2 class="section-title">Infos & Réservation Groupe</h2>
+    <p class="section-desc">Retrouve l'itinéraire exact ou contacte l'équipe REAL'EKIP sur WhatsApp.</p>
 
-        <figure class="card">
-          <img src="images/baby-foot.jpg" alt="Deux amies jouent au baby-foot sous les palmiers d’Eden Beach" width="810" height="1080" loading="lazy">
-          <figcaption>
-            <strong>Jeux</strong>
-            <span>Baby-foot, ludo, dame et billard.</span>
-          </figcaption>
-        </figure>
-
-        <figure class="card">
-          <img src="images/grillades.jpg" alt="Grillades préparées sur place" width="810" height="1080" loading="lazy">
-          <figcaption>
-            <strong>Grillades</strong>
-            <span>Cuites sur place, à toute heure de la nuit.</span>
-          </figcaption>
-        </figure>
-
-        <figure class="card">
-          <img src="images/cocktails.jpg" alt="Cocktails servis au bar" width="810" height="1080" loading="lazy">
-          <figcaption>
-            <strong>Cocktails et boissons</strong>
-            <span>1 cocktail ou 1 shot offert avec ton ticket.</span>
-          </figcaption>
-        </figure>
-
-        <figure class="card">
-          <img src="images/danse.jpg" alt="Ambiance dansante en bordure d’eau" width="810" height="1080" loading="lazy">
-          <figcaption>
-            <strong>DJ live et danse</strong>
-            <span>Non-stop jusqu’à l’aube.</span>
-          </figcaption>
-        </figure>
-
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2 class="display">Ticket</h2>
-      <div class="ticket">
-        <div class="price"><b>3K</b><span>3 000 FCFA</span></div>
-        <div class="perk">
-          <p>Ton ticket te donne droit à</p>
-          <strong>1 cocktail ou 1 shot offert</strong>
-        </div>
-      </div>
-      <p class="lead">
-        Réserve vite ta place en ligne sur
-        <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener noreferrer">Tikerama</a>
-        ou par WhatsApp.
-      </p>
-    </div>
-</section>
-
-  <section class="book" id="reserver">
-    <div class="wrap box">
-
-      <form id="resa" novalidate>
-        <h2 class="display">Réserver ta place</h2>
-
-        <label for="nom">Ton nom</label>
-        <input id="nom" autocomplete="name" maxlength="60" required placeholder="Ex : Aïcha Koné">
-
-        <label for="tel">Ton numéro</label>
-        <input id="tel" type="tel" autocomplete="tel" maxlength="20" inputmode="tel" required placeholder="Ex : 07 00 00 00 00">
-
-        <label for="nb">Nombre de tickets</label>
-        <select id="nb">
-          <option>1</option><option>2</option><option>3</option>
-          <option>4</option><option>5</option><option>6</option>
-        </select>
-
-        <label for="contact">Écrire à</label>
-        <select id="contact">
-          <option value="2250103889012">01 03 88 90 12</option>
-          <option value="2250708308346">07 08 30 83 46</option>
-          <option value="2250789042338">07 89 04 23 38</option>
-          <option value="2250778430952">07 78 43 09 52</option>
-        </select>
-
-        
-        <div class="hp" aria-hidden="true">
-          <label for="site">Ne pas remplir</label>
-          <input id="site" tabindex="-1" autocomplete="off">
+    <div class="info-grid">
+      <!-- COLONNE INFOS & GOOGLE MAPS -->
+      <div class="info-box">
+        <div class="info-row">
+          <h4>📅 Date & Horaire</h4>
+          <p>Mardi <strong>22 Décembre 2026</strong> — De <strong>20h00 jusqu'à l'aube</strong></p>
         </div>
 
-        <button class="btn" type="submit" id="send">Réserver sur WhatsApp</button>
-        <p class="err" id="err" role="status"></p>
-        <p class="small">Ton nom et ton numéro sont vus uniquement par les organisateurs.</p>
+        <div class="info-row">
+          <h4>👗 Dress Code</h4>
+          <p><strong>SEXY & ÉLÉGANT</strong> (Tenue correcte exigée)</p>
+        </div>
+
+        <div class="info-row">
+          <h4>📍 Lieu & Itinéraire</h4>
+          <p><strong>Eden Beach d'Azito</strong> — Yopougon, Abidjan</p>
+          <a href="https://google.com" target="_blank" rel="noopener" class="btn-maps">
+            🗺️ Ouvrir l'itinéraire Google Maps
+          </a>
+        </div>
+
+        <div class="info-row">
+          <h4>📞 Infoline & Réservation WhatsApp</h4>
+          <div class="wa-buttons-list">
+            <a href="https://wa.me" target="_blank" rel="noopener" class="wa-link">💬 +225 07 89 04 23 38</a>
+            <a href="https://wa.me" target="_blank" rel="noopener" class="wa-link">💬 +225 01 04 23 74 86</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLONNE FORMULAIRE -->
+      <form id="bookingForm">
+        <h3>Réservation Rapide / Groupe</h3>
+        <input type="text" id="nom" placeholder="Ton nom ou pseudo" required />
+        <input type="tel" id="tel" placeholder="Ton numéro WhatsApp" required />
+        <select id="personnes">
+          <option value="1 personne (3 000 F)">1 personne (3 000 F)</option>
+          <option value="2 personnes (6 000 F)">2 personnes (6 000 F)</option>
+          <option value="Groupe (3 à 5 personnes)">Groupe (3 à 5 personnes)</option>
+          <option value="Groupe VIP (+5 personnes)">Groupe VIP (+5 personnes)</option>
+        </select>
+        <select id="numeroDestination">
+          <option value="2250789042338">Envoyer au +225 07 89 04 23 38</option>
+          <option value="2250104237486">Envoyer au +225 01 04 23 74 86</option>
+        </select>
+        <textarea id="message" rows="3" placeholder="Une question ou demande particulière ? (Optionnel)"></textarea>
+        <button type="submit">Envoyer ma demande sur WhatsApp</button>
       </form>
-
-      <div class="tel">
-        <p class="lead">Une question ? Écris-nous directement sur WhatsApp.</p>
-        <a href="https://wa.me/2250103889012" target="_blank" rel="noopener noreferrer">01 03 88 90 12</a>
-        <a href="https://wa.me/2250708308346" target="_blank" rel="noopener noreferrer">07 08 30 83 46</a>
-        <a href="https://wa.me/2250789042338" target="_blank" rel="noopener noreferrer">07 89 04 23 38</a>
-        <a href="https://wa.me/2250778430952" target="_blank" rel="noopener noreferrer">07 78 43 09 52</a>
-      </div>
-
     </div>
   </section>
-</main>
 
-<footer>
-  <div class="wrap">
-    <b>NO LIMITE</b><br>
-    Organisé par Réal’Ekip. Eden Beach, Azito, Abidjan.
-  </div>
-</footer>
+  <!-- PIED DE PAGE -->
+  <footer>
+    <p><strong>NO LIMITE ÉVENT</strong> — La nuit où la lagune s'enflamme • Signé <strong>REAL'EKIP</strong></p>
+    <p>22 Décembre 2026 • 20h00 • Eden Beach d'Azito, Yopougon</p>
+  </footer>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
