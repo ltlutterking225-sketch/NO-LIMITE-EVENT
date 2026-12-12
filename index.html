@@ -11,7 +11,7 @@
 </head>
 <body>
 
-  <!-- BARRE DE NAVIGATION -->
+  
   <header>
     <div class="logo">
       NO LIMITE
@@ -22,11 +22,11 @@
       <a href="#affiche">L'Affiche & Galerie</a>
       <a href="#billetterie">Ticket</a>
       <a href="#infos">Infos & Contact</a>
+      <a href="#decouverte-video">Vidéo & Son</a>
     </nav>
     <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="nav-btn">Réserver (3K)</a>
   </header>
 
-  <!-- BANNIÈRE D'ACCUEIL (HERO) AVEC FOND SOIRÉE PLEIN AIR -->
   <section class="hero">
     <div class="badge-organizer">🌴 REAL'EKIP PRÉSENTE 🌴</div>
     <h1>NO LIMITE</h1>
@@ -35,7 +35,6 @@
       Préparez-vous à vivre une soirée exceptionnelle au bord de l'eau à <strong>Eden Beach d'Azito</strong> : DJ Live, prestations artistiques, grillades, jeux et ambiance garantie jusqu'à l'aube !
     </p>
 
-    <!-- COMPTE À REBOURS EN DIRECT -->
     <div class="countdown" id="countdown">
       <div class="time-box"><span id="days">00</span><small>Jours</small></div>
       <div class="time-box"><span id="hours">00</span><small>Heures</small></div>
@@ -43,15 +42,15 @@
       <div class="time-box"><span id="seconds">00</span><small>Sec</small></div>
     </div>
 
-    <!-- INFORMATIONS CLÉS -->
     <div class="key-pills">
       <div class="pill">📅 <strong>22 Décembre 2026</strong> • 20h jusqu'à l'aube</div>
       <div class="pill">📍 <strong>Eden Beach</strong>, Azito Yopougon</div>
       <div class="pill">🍸 <strong>Cocktail ou Shot offert</strong></div>
       <div class="pill">✨ Dress Code : <strong>Sexy & Élégant</strong></div>
+      <div class="pill pill-security">🛡️ <strong>Sécurité 100 % Garantie</strong></div>
+
     </div>
 
-    <!-- BOUTONS D'ACTION -->
     <div class="cta-group">
       <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="btn-primary">
         🎟️ Réserver sur Tikerama (3 000 F)
@@ -62,17 +61,72 @@
     </div>
   </section>
 
-  <!-- SECTION PROGRAMME -->
   <section id="programme">
     <h2 class="section-title">Au Programme</h2>
     <p class="section-desc">Le plaisir sans limite, l'ambiance sans frontière les pieds dans le sable.</p>
 
-    <div class="grid-cards">
-      <div class="card">
-        <div class="card-icon">🎲</div>
-        <h3>Espace Jeux & Défis</h3>
-        <p>Affronte tes amis autour de parties de <strong>Ludo, Baby-foot, Dame et Billard</strong> toute la nuit.</p>
+  <section id="jeux">
+    <h2 class="section-title">🎮 Les Jeux au Programme</h2>
+    <p class="section-desc">4 espaces de jeux en accès libre toute la nuit pour pimenter la soirée entre amis !</p>
+
+    <div class="games-showcase">
+      <div class="game-box">
+        <img src="images/billard.jpg" alt="Espace Billard NO LIMITE" class="game-photo">
+        <div class="game-content">
+          <span class="game-badge">TOURNOI & LIBRE</span>
+          <h3>🎱 BILLARD</h3>
+          <p>Table dédiée pour vos duels et défis nocturnes au bord de la plage.</p>
+        </div>
       </div>
+
+      <div class="game-box">
+        <img src="images/babyfoot.jpg" alt="Espace Baby-foot NO LIMITE" class="game-photo">
+        <div class="game-content">
+          <span class="game-badge">AMBIANCE & DÉFIS</span>
+          <h3>⚽ BABY-FOOT</h3>
+          <p>Matchs rapides en 1 contre 1 ou en équipe dans une ambiance survoltée.</p>
+        </div>
+      </div>
+
+      <div class="game-box">
+        <img src="images/ludo.jpg" alt="Espace Ludo NO LIMITE" class="game-photo">
+        <div class="game-content">
+          <span class="game-badge">CONVIVIALITÉ</span>
+          <h3>🎲 LUDO</h3>
+          <p>Parties endiablées entre potes autour d'un verre et des grillades.</p>
+        </div>
+      </div>
+
+      <div class="game-box">
+        <img src="images/dame.jpg" alt="Espace Jeu de Dame NO LIMITE" class="game-photo">
+        <div class="game-content">
+          <span class="game-badge">STRATÉGIE</span>
+          <h3>♟️ JEU DE DAME</h3>
+          <p>Affronte les meilleurs stratèges de la soirée à Eden Beach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="decouverte-video">
+    <h2 class="section-title">Découvre le Coin en Vidéo</h2>
+    <p class="section-desc">Aperçu grand format d'Eden Beach d'Azito — clique sur la vidéo pour lancer l'image et le son de l'artiste.</p>
+
+    <div class="venue-media-box">
+      <video id="venueVideo" controls playsinline>
+        <source src="Vidéos/ambiance-hd.mp4" type="video/mp4">
+        Ton navigateur ne supporte pas la lecture de vidéos.
+      </video>
+
+      <button type="button" id="soundToggleBtn" class="video-sound-badge">
+        🔊 Son Artiste : Actif
+      </button>
+
+      <audio id="artistAudio" preload="metadata">
+        <source src="audio/HIMRA MAUVAIS DJO.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </section>
 
       <div class="card">
         <div class="card-icon">🎧</div>
@@ -94,13 +148,12 @@
     </div>
   </section>
 
-  <!-- SECTION AFFICHE OFFICIELLE & GALERIE -->
   <section id="affiche">
     <h2 class="section-title">L'Affiche & L'Ambiance</h2>
     <p class="section-desc">Découvre l'affiche officielle de NO LIMITE ÉVENT et l'esprit de la soirée.</p>
 
     <div class="gallery">
-      <!-- AFFICHE OFFICIELLE RÉCUPÉRÉE DE TIKERAMA -->
+      
       <div class="gallery-item poster-card">
         <img src="images/Affiche Officiel NO LIMIT.jpg" alt="Affiche officielle NO LIMITE ÉVENT">
         <div class="gallery-caption">🔥 Affiche Officielle — NO LIMITE ÉVENT</div>
@@ -123,36 +176,51 @@
     </div>
   </section>
 
-  <!-- SECTION BILLETTERIE TIKERAMA -->
-  <section id="billetterie">
-    <h2 class="section-title">Prends ton Ticket</h2>
-    <p class="section-desc">Clique sur réserver pour commander directement ton pass officiel sur Tikerama.</p>
+      <div class="pricing-grid">
 
-    <div class="ticket-box">
-      <span class="ticket-tag">BILLETTERIE OFFICIELLE TIKERAMA</span>
-      <h3>PASS NO LIMITE — 22 DÉC. 2026</h3>
-      <div class="price">3 000 <span>FCFA</span></div>
+      <div class="ticket-box">
+        <span class="ticket-tag">BILLETTERIE OFFICIELLE TIKERAMA</span>
+        <h3>PASS NO LIMITE — 22 DÉC.</h3>
+        <div class="price">3 000 <span>FCFA</span></div>
 
-      <ul class="perks-list">
-        <li>✅ Accès complet à la soirée plage (20h à l'aube)</li>
-        <li>✅ <strong>1 Cocktail ou 1 Shot offert</strong></li>
-        <li>✅ Accès libre aux jeux (Ludo, Baby-foot, Dame, Billard)</li>
-        <li>✅ Prestations artistiques & DJ Live</li>
-      </ul>
+        <ul class="perks-list">
+          <li>✅ Accès complet à la soirée plage (20h à l'aube)</li>
+          <li>✅ <strong>1 Cocktail ou 1 Shot offert</strong></li>
+          <li>✅ Accès aux jeux : <strong>Billard, Baby-foot, Ludo & Dame</strong></li>
+          <li>✅ Prestations artistiques & DJ Live</li>
+          <li>✅ <strong>Sécurité garantie toute la soirée</strong></li>
+        </ul>
 
-      <a href="https://tikerama.com/m/events/3794" target="_blank" rel="noopener" class="btn-primary full-width">
-        🎟️ Réserver maintenant sur Tikerama
-      </a>
+        <a href="https://tikerama.com" target="_blank" rel="noopener" class="btn-primary full-width">
+          🎟️ Réserver sur Tikerama
+        </a>
+      </div>
+
+      <div class="ticket-box vip-box">
+        <img src="Images/salon.jpg" alt="Salon VIP NO LIMITE" class="vip-cover-img">
+        <span class="ticket-tag">ESPACE PRIVÉ • SUR RÉSERVATION</span>
+        <h3>SALON VIP NO LIMITE</h3>
+        <div class="price"><small class="from-price">À partir de</small> 25 000 <span>FCFA</span></div>
+
+        <ul class="perks-list">
+          <li>🛋️ <strong>1 Salon VIP réservé</strong> pour toi et ta team</li>
+          <li>🍾 <strong>2 Baron Blanc</strong> inclus</li>
+          <li>🥂 <strong>1 Torley</strong> inclus</li>
+          <li>🥃 <strong>1 lot de 7 Shots</strong> inclus</li>
+          <li>🛡️ Service & sécurité dédiés toute la nuit</li>
+        </ul>
+
+        <a href="whatsapp://send?phone=2250789042338&text=Bonjour%20REAL'EKIP%20!%20Je%20souhaite%20r%C3%A9server%20un%20SALON%20VIP%20(%C3%A0%20partir%20de%2025%20000%20F)%20pour%20NO%20LIMITE." class="btn-whatsapp full-width" style="justify-content: center;">
+          💬 Réserver un Salon sur WhatsApp
+        </a>
+      </div>
     </div>
-  </section>
 
-  <!-- SECTION INFOS PRATIQUES, MAPS & FORMULAIRE -->
   <section id="infos">
     <h2 class="section-title">Infos & Réservation Groupe</h2>
     <p class="section-desc">Retrouve l'itinéraire exact ou contacte l'équipe REAL'EKIP sur WhatsApp.</p>
 
     <div class="info-grid">
-      <!-- COLONNE INFOS & GOOGLE MAPS -->
       <div class="info-box">
         <div class="info-row">
           <h4>📅 Date & Horaire</h4>
@@ -181,7 +249,6 @@
         </div>
       </div>
 
-      <!-- COLONNE FORMULAIRE -->
       <form id="bookingForm">
         <h3>Réservation Rapide / Groupe</h3>
         <input type="text" id="nom" placeholder="Ton nom ou pseudo" required />
@@ -195,6 +262,8 @@
         <select id="numeroDestination">
           <option value="2250789042338">Envoyer au +225 07 89 04 23 38</option>
           <option value="2250104237486">Envoyer au +225 01 04 23 74 86</option>
+          <option value="Réservation Salon VIP (à partir de 25 000 F : 2 Baron Blanc + 1 Torley + 7 Shots)">Salon VIP (à partir de 25 000 F)</option>
+
         </select>
         <textarea id="message" rows="3" placeholder="Une question ou demande particulière ? (Optionnel)"></textarea>
         <button type="submit">Envoyer ma demande sur WhatsApp</button>
@@ -202,7 +271,6 @@
     </div>
   </section>
 
-  <!-- PIED DE PAGE -->
   <footer>
     <p><strong>NO LIMITE ÉVENT</strong> — La nuit où la lagune s'enflamme • Signé <strong>REAL'EKIP</strong></p>
     <p>22 Décembre 2026 • 20h00 • Eden Beach d'Azito, Yopougon</p>

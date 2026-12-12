@@ -1,4 +1,4 @@
-// 1. COMPTE À REBOURS JUSQU'AU 22 DÉCEMBRE 2026 À 20H00
+
 const eventDate = new Date("December 22, 2026 20:00:00").getTime();
 
 function updateCountdown() {
@@ -24,7 +24,6 @@ function updateCountdown() {
 setInterval(updateCountdown, 1000);
 updateCountdown();
 
-// 2. ENVOI DU FORMULAIRE VERS WHATSAPP
 document.getElementById("bookingForm").addEventListener("submit", function (e) {
   e.preventDefault();
 
@@ -41,6 +40,42 @@ document.getElementById("bookingForm").addEventListener("submit", function (e) {
     `• Formule : ${personnes}\n` +
     `• Note : ${msg || "Aucune"}`;
 
-  const url = `https://wa.me{numeroWhatsApp}?text=${encodeURIComponent(texte)}`;
-  window.open(url, "_blank");
+      const url = "whatsapp://send?phone=" + numeroWhatsApp + "&text=" + encodeURIComponent(texte);
+  window.location.href = url;
 });
+
+const venueVideo = document.getElementById("venueVideo");
+const artistAudio = document.getElementById("artistAudio");
+const soundToggleBtn = document.getElementById("soundToggleBtn");
+let isArtistSoundEnabled = true;
+
+if (venueVideo && artistAudio) {
+  venueVideo.addEventListener("play", () => {
+    venueVideo.muted = true;
+    if (isArtistSoundEnabled) {
+      artistAudio.play().catch(() => {});
+    }
+  });
+
+  venueVideo.addEventListener("pause", () => {
+    artistAudio.pause();
+  });
+
+  venueVideo.addEventListener("ended", () => {
+    artistAudio.pause();
+    artistAudio.currentTime = 36;
+  });
+
+  if (soundToggleBtn) {
+    soundToggleBtn.addEventListener("click", () => {
+      isArtistSoundEnabled = !isArtistSoundEnabled;
+      if (isArtistSoundEnabled) {
+        soundToggleBtn.textContent = "🔊 Son Artiste : Actif";
+        if (!venueVideo.paused) artistAudio.play().catch(() => {});
+      } else {
+        soundToggleBtn.textContent = "🔇 Son Artiste : Coupé";
+        artistAudio.pause();
+      }
+    });
+  }
+}
